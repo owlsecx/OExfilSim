@@ -26,7 +26,7 @@ const TAGLINE = "Exfiltration Channel Detector & Simulator"
 
 const SUBLINE = "PCAP · Zeek · Flows · DNS/DoH · Beacons · Baselines · Top Talkers · Sim"
 
-const VERSION = "1.1"
+const VERSION = "1.0"
 
 const AUTHOR = "khaled.s.haddad"
 
